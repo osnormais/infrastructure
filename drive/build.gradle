@@ -1,0 +1,4 @@
+subprojects {
+    group = 'org.osnormais'
+    version = '1.0.0'
+}
